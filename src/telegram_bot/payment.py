@@ -32,7 +32,7 @@ from src.telegram_bot.db import (
 
 from aiocryptopay import AioCryptoPay, Networks
 
-CRYPTOBOT_API_TOKEN = "105812:AAw8nbwwIOjrHfcp3BiZLgsDsUInQCZAxQZ"
+CRYPTOBOT_API_TOKEN = "..."
 cryptobot_api = AioCryptoPay(
     token=CRYPTOBOT_API_TOKEN,
     network=Networks.MAIN_NET,
