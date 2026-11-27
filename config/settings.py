@@ -11,8 +11,8 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # Пути к файлам и папкам
 
 BASE_USERS_DIR = BASE_DIR / "data/permanent/users"
-TELEGRAM_VIDEOS_DIR = BASE_DIR / "7874147018:AAHCxjTsjL7AY8iBNpRcUvlfSUHfmx8Os6c/videos"
-TELEGRAM_DOCS_DIR = BASE_DIR / "7874147018:AAHCxjTsjL7AY8iBNpRcUvlfSUHfmx8Os6c/documents"
+TELEGRAM_VIDEOS_DIR = BASE_DIR / ".../videos"
+TELEGRAM_DOCS_DIR = BASE_DIR / ".../documents"
 
 # Telegram-bot
 
