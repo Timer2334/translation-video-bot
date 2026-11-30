@@ -6,7 +6,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![aiogram](https://img.shields.io/badge/aiogram-3.18-26A5E4?logo=telegram&logoColor=white)
-![Runtime](https://img.shields.io/badge/Bridge-Bun%20%2B%20TypeScript-FBF0DF?logo=bun&logoColor=black)
+![Runtime](https://img.shields.io/badge/Bridge-Bun%20%2B%20TypeScript-FBF0DF?logo=bun&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/Media-FFmpeg%20%2F%20FFprobe-007808?logo=ffmpeg&logoColor=white)
 ![License](https://img.shields.io/badge/License-Educational%20Non--Commercial-lightgrey)
 
